@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skepsis"
+  short_description: "Review changes against the parent branch in Skepsis"
+  default_prompt: "Use $sk to open this branch against its parent branch through the working copy, with review comments sent here."
