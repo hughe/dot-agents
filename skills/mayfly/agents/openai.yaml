@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mayfly Chat"
+  short_description: "Coordinate agents by name and job in Mayfly Chat"
+  default_prompt: "Use $mayfly as [agent name] to [job description]. Monitor until I say stop or the session ends. You may post project updates, acknowledge handoffs and answer project questions."
